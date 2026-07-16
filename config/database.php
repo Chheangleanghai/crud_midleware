@@ -3,7 +3,7 @@
 // Database Connection (PDO)
 // ============================================
 $host = 'localhost';
-$dbname = 'unit6_crud_midleware';
+$dbname = 'php_crud_ajax_ralation3';
 $username = 'root';
 $password = ''; // put your MySQL password here
 
